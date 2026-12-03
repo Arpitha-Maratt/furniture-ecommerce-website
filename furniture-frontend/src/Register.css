@@ -1,0 +1,228 @@
+.register-page {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #f8f6f1;
+}
+
+.register-image {
+    position: relative;
+    min-height: 100vh;
+    background:
+            linear-gradient(rgba(35, 29, 22, 0.25), rgba(35, 29, 22, 0.55)),
+            url("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200&q=85")
+            center/cover no-repeat;
+    display: flex;
+    align-items: flex-end;
+    padding: 65px;
+}
+
+.register-image-content {
+    color: #fff;
+    max-width: 430px;
+}
+
+.register-image-content p {
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.register-image-content h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 4vw, 60px);
+    font-weight: 400;
+    line-height: 1.15;
+}
+
+.register-form-section {
+    padding: 35px 9%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.register-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #4b3a2a;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    margin-bottom: 45px;
+}
+
+.register-brand span {
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 5px;
+    margin-top: 7px;
+}
+
+.register-form-container {
+    width: 100%;
+    max-width: 470px;
+    margin: 0 auto;
+}
+
+.register-eyebrow {
+    color: #a18a69;
+    font-size: 11px;
+    letter-spacing: 2.5px;
+    margin-bottom: 13px;
+}
+
+.register-form-container h2 {
+    font-family: Georgia, serif;
+    color: #30271f;
+    font-size: 39px;
+    font-weight: 400;
+    margin-bottom: 13px;
+}
+
+.register-form-container h2 em {
+    color: #9b8060;
+    font-weight: 400;
+}
+
+.register-description {
+    color: #81776c;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 27px;
+}
+
+.register-form-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.register-name-fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+}
+
+.register-form-container input {
+    width: 100%;
+    padding: 15px 14px;
+    border: 1px solid #ded8ce;
+    background: #fff;
+    outline: none;
+    font-size: 13px;
+    color: #30271f;
+    transition: border-color 0.3s ease;
+}
+
+.register-form-container input:focus {
+    border-color: #927a5d;
+}
+
+.register-form-container input::placeholder {
+    color: #aaa197;
+}
+
+.register-password {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.register-password input {
+    padding-right: 48px;
+}
+
+.register-password button {
+    position: absolute;
+    right: 13px;
+    border: none;
+    background: transparent;
+    color: #766957;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.register-password button svg {
+    width: 19px;
+}
+
+.register-submit {
+    width: 100%;
+    padding: 16px;
+    background: #806b50;
+    color: #fff;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.register-submit:hover {
+    background: #5f4d38;
+}
+
+.register-submit:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.register-error {
+    padding: 12px;
+    margin-bottom: 17px;
+    background: #f9e8e5;
+    color: #a33d32;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.register-login-link {
+    text-align: center;
+    color: #81776c;
+    font-size: 13px;
+    margin-top: 25px;
+}
+
+.register-login-link a {
+    color: #806b50;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.register-login-link a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 850px) {
+    .register-page {
+        grid-template-columns: 1fr;
+    }
+
+    .register-image {
+        display: none;
+    }
+
+    .register-form-section {
+        min-height: 100vh;
+        padding: 35px 7%;
+    }
+}
+
+@media (max-width: 480px) {
+    .register-form-container h2 {
+        font-size: 32px;
+    }
+
+    .register-name-fields {
+        grid-template-columns: 1fr;
+    }
+}

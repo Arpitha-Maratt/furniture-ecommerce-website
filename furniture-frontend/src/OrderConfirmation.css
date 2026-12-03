@@ -1,0 +1,243 @@
+
+.confirmation-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 30px 90px;
+    color: #30271f;
+}
+
+.confirmation-header {
+    text-align: center;
+    padding: 45px 20px;
+    background: #fcfaf6;
+    border: 1px solid #e9e2d8;
+    margin-bottom: 40px;
+}
+
+.confirmation-header svg {
+    color: #8b683e;
+    margin-bottom: 20px;
+}
+
+.confirmation-header > span {
+    display: block;
+    color: #a17b45;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.confirmation-header h1 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: 400;
+    margin: 15px 0;
+}
+
+.confirmation-header p {
+    color: #81786e;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.confirmation-header > strong {
+    display: inline-block;
+    margin-top: 15px;
+    color: #8b683e;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.confirmation-layout {
+    display: grid;
+    grid-template-columns: 1.2fr 0.9fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.confirmation-details {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.confirmation-card,
+.confirmation-summary {
+    background: #fff;
+    border: 1px solid #e9e2d8;
+    padding: 25px;
+}
+
+.confirmation-card h2,
+.confirmation-summary h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: 400;
+    margin: 0 0 22px;
+}
+
+.confirmation-card h2 svg {
+    color: #a17b45;
+}
+
+.confirmation-info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    margin-top: 17px;
+    font-size: 13px;
+}
+
+.confirmation-info-row span {
+    color: #81786e;
+}
+
+.confirmation-info-row strong {
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.confirmation-address {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #70675e;
+}
+
+.confirmation-address strong {
+    color: #30271f;
+    font-size: 15px;
+}
+
+.confirmation-address p {
+    margin: 5px 0;
+}
+
+.confirmation-summary {
+    position: sticky;
+    top: 25px;
+}
+
+.confirmation-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 17px 0;
+    border-bottom: 1px solid #e9e2d8;
+    font-size: 13px;
+}
+
+.confirmation-item p {
+    color: #81786e;
+    margin: 7px 0 0;
+    font-size: 12px;
+}
+
+.confirmation-item > strong {
+    white-space: nowrap;
+}
+
+.confirmation-grand-total {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 22px;
+    padding-top: 20px;
+    border-top: 1px solid #e9e2d8;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.confirmation-grand-total strong {
+    color: #987344;
+    font-size: 20px;
+}
+
+.confirmation-payment-note {
+    margin-top: 18px;
+    color: #81786e;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.confirmation-footer {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.confirmation-home-button {
+    display: inline-block;
+    padding: 15px 35px;
+    background: #8b683e;
+    border: 1px solid #8b683e;
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: all 0.2s;
+}
+
+.confirmation-home-button:hover {
+    background: #70512f;
+}
+
+.confirmation-loading,
+.confirmation-error {
+    padding: 100px 20px;
+    text-align: center;
+    color: #81786e;
+}
+
+.confirmation-error a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #8b683e;
+}
+
+@media (max-width: 768px) {
+    .confirmation-page {
+        padding: 35px 18px 60px;
+    }
+
+    .confirmation-header {
+        padding: 35px 15px;
+    }
+
+    .confirmation-header h1 {
+        font-size: 29px;
+    }
+
+    .confirmation-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .confirmation-summary {
+        position: static;
+    }
+
+    .confirmation-card,
+    .confirmation-summary {
+        padding: 20px;
+    }
+}
+
+.confirmation-location-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+    color: #a17b45;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.confirmation-location-link:hover {
+    color: #70512f;
+    text-decoration: underline;
+}

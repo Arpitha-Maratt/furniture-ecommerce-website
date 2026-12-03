@@ -1,0 +1,384 @@
+
+.about-page {
+    background: #f8f6f1;
+    color: #30251e;
+    font-family: inherit;
+}
+
+.about-page section {
+    padding: 75px 8%;
+}
+
+.about-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+    min-height: 570px;
+}
+
+.about-eyebrow,
+.about-section-heading span,
+.about-consultation-content > span,
+.about-contact-info > span,
+.about-final > span {
+    color: #a17b50;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.about-hero h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.15;
+    margin: 22px 0;
+    font-weight: 500;
+}
+
+.about-hero h1 span {
+    display: block;
+    color: #a17b50;
+    font-style: italic;
+}
+
+.about-hero-content > p {
+    color: #756b62;
+    line-height: 1.9;
+    max-width: 520px;
+    font-size: 15px;
+}
+
+.about-primary-btn,
+.about-back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 25px;
+    padding: 15px 23px;
+    background: #493528;
+    color: white;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    transition: 0.3s;
+}
+
+.about-primary-btn:hover,
+.about-back-btn:hover {
+    background: #a17b50;
+}
+
+.about-hero-image img {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+.about-trust {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background: #493528;
+    color: white;
+    text-align: center;
+    gap: 25px;
+}
+
+.about-trust > div {
+    padding: 15px;
+}
+
+.about-trust svg {
+    color: #d5b58d;
+}
+
+.about-trust h2 {
+    font-size: 32px;
+    font-weight: 500;
+    margin: 12px 0 5px;
+}
+
+.about-trust p {
+    color: #e0d5ca;
+    font-size: 13px;
+}
+
+.about-section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.about-section-heading h2,
+.about-contact-info h2,
+.about-consultation h2,
+.about-final h2 {
+    font-size: clamp(29px, 4vw, 43px);
+    font-weight: 500;
+    margin: 15px 0;
+    line-height: 1.3;
+}
+
+.about-story {
+    max-width: 1050px;
+    margin: auto;
+    text-align: center;
+}
+
+.about-story > p {
+    color: #756b62;
+    font-size: 15px;
+    line-height: 2;
+    max-width: 850px;
+    margin: 15px auto;
+}
+
+.about-services {
+    background: #f0ece4;
+}
+
+.about-section-heading > p {
+    color: #756b62;
+    line-height: 1.8;
+}
+
+.about-service-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.about-service-card {
+    background: #fffefa;
+    padding: 30px 23px;
+    min-height: 220px;
+    border: 1px solid #e8dfd2;
+    transition: 0.3s;
+}
+
+.about-service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px #49352812;
+}
+
+.about-service-card svg {
+    color: #a17b50;
+}
+
+.about-service-card h3 {
+    font-size: 17px;
+    font-weight: 600;
+    margin: 20px 0 12px;
+}
+
+.about-service-card p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #756b62;
+}
+
+.about-consultation {
+    background: #493528;
+    color: white;
+    text-align: center;
+}
+
+.about-consultation-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.about-consultation-content > p,
+.about-final > p {
+    color: #e0d5ca;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.about-consultation-content > span {
+    color: #d5b58d;
+}
+
+.about-upload-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #d5b58d;
+    color: #30251e;
+    padding: 14px 22px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.about-upload-btn input {
+    display: none;
+}
+
+.about-photo-preview {
+    margin: 25px auto 0;
+    max-width: 350px;
+}
+
+.about-photo-preview img {
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+}
+
+.about-photo-preview p {
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.about-delivery {
+    text-align: center;
+}
+
+.about-delivery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.about-delivery-grid > div {
+    padding: 35px;
+    background: #fffefa;
+    border: 1px solid #e8dfd2;
+}
+
+.about-delivery-grid svg {
+    color: #a17b50;
+}
+
+.about-delivery-grid h3 {
+    margin: 15px 0 10px;
+}
+
+.about-delivery-grid p {
+    color: #756b62;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.about-delivery-grid strong {
+    display: block;
+    color: #a17b50;
+    font-size: 23px;
+    margin-top: 15px;
+}
+
+.about-contact {
+    background: #f0ece4;
+}
+
+.about-contact-info {
+    max-width: 750px;
+    margin: auto;
+}
+
+.about-contact-item {
+    display: flex;
+    gap: 18px;
+    margin-top: 27px;
+    align-items: flex-start;
+}
+
+.about-contact-item svg {
+    color: #a17b50;
+    flex-shrink: 0;
+    margin-top: 3px;
+}
+
+.about-contact-item h3 {
+    font-size: 15px;
+    margin: 0 0 8px;
+}
+
+.about-contact-item p,
+.about-contact-item a {
+    color: #756b62;
+    font-size: 14px;
+    line-height: 1.8;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.about-final {
+    text-align: center;
+    background: #493528;
+    color: white;
+}
+
+.about-final > span {
+    color: #d5b58d;
+}
+
+.about-final > p {
+    max-width: 650px;
+    margin: auto;
+}
+
+@media (max-width: 900px) {
+    .about-service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-hero {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 650px) {
+    .about-page section {
+        padding: 55px 6%;
+    }
+
+    .about-hero {
+        grid-template-columns: 1fr;
+    }
+
+    .about-hero-image img {
+        height: 300px;
+    }
+
+    .about-trust {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .about-service-grid,
+    .about-delivery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-section-heading h2,
+    .about-contact-info h2 {
+        font-size: 30px;
+    }
+}
+.about-customer-details {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.about-customer-details input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d8c9b5;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+.about-customer-details input:focus {
+    border-color: #8b6b45;
+}
+
+.about-customer-details button {
+    cursor: pointer;
+    border: none;
+}
