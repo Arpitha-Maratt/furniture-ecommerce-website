@@ -1,0 +1,487 @@
+
+.help-page {
+    background: #faf8f4;
+    color: #38291f;
+    min-height: 100vh;
+    padding-bottom: 30px;
+}
+
+.help-hero {
+    min-height: 360px;
+    background: linear-gradient(115deg, #302219, #604632);
+    color: #fffaf3;
+    padding: 75px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+}
+
+.help-hero-content {
+    max-width: 650px;
+    position: relative;
+    z-index: 1;
+}
+
+.help-eyebrow {
+    color: #b99765;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    display: block;
+    margin-bottom: 16px;
+}
+
+.help-hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 400;
+    margin: 0 0 18px;
+    line-height: 1.15;
+}
+
+.help-hero h1 span {
+    color: #d8bd91;
+    font-style: italic;
+}
+
+.help-hero-content > p {
+    color: #e3d8cc;
+    line-height: 1.8;
+    font-size: 15px;
+    max-width: 520px;
+    margin-bottom: 28px;
+}
+
+.help-hero-button,
+.help-account-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    background: #c4a477;
+    color: #302219;
+    padding: 14px 22px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.25s;
+}
+
+.help-hero-button:hover,
+.help-account-button:hover {
+    background: #e0c69e;
+    transform: translateY(-2px);
+}
+
+.help-hero-decoration {
+    color: #c5a77e;
+    opacity: 0.3;
+    margin-right: 7%;
+}
+
+.help-intro {
+    text-align: center;
+    max-width: 650px;
+    margin: 75px auto 40px;
+    padding: 0 20px;
+}
+
+.help-intro h2,
+.help-contact-info h2,
+.help-account-banner h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(28px, 3vw, 38px);
+    font-weight: 400;
+    color: #38291f;
+    margin: 0 0 14px;
+}
+
+.help-intro > p,
+.help-account-banner p {
+    color: #81766c;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.help-grid {
+    max-width: 1180px;
+    margin: 0 auto 75px;
+    padding: 0 25px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.help-card {
+    background: #fff;
+    padding: 30px 27px;
+    border: 1px solid #eee7dc;
+    position: relative;
+    transition: 0.3s;
+}
+
+.help-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(64, 45, 30, 0.08);
+    border-color: #c5a77e;
+}
+
+.help-card-icon,
+.help-contact-icon {
+    width: 48px;
+    height: 48px;
+    background: #f3ede3;
+    color: #8b6844;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 22px;
+}
+
+.help-card-number {
+    position: absolute;
+    top: 30px;
+    right: 27px;
+    color: #d6c8b5;
+    font-family: Georgia, serif;
+    font-size: 23px;
+}
+
+.help-card h3 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: 400;
+    margin: 0 0 10px;
+}
+
+.help-card > p {
+    color: #897e73;
+    font-size: 13px;
+    line-height: 1.7;
+    min-height: 44px;
+}
+
+.help-card ul {
+    padding-left: 18px;
+    margin: 20px 0 0;
+}
+
+.help-card li {
+    color: #64594f;
+    font-size: 13px;
+    line-height: 1.8;
+    padding-left: 3px;
+    margin-bottom: 8px;
+}
+
+.help-card li::marker {
+    color: #b18b5c;
+}
+
+.help-account-banner {
+    max-width: 1130px;
+    margin: 0 auto 85px;
+    padding: 40px 45px;
+    background: #eee7dc;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.help-account-banner h2 {
+    font-size: 29px;
+}
+
+.help-account-banner p {
+    margin-bottom: 0;
+}
+
+.help-account-button {
+    white-space: nowrap;
+}
+
+.help-faq-section {
+    max-width: 850px;
+    margin: 0 auto 85px;
+    padding: 0 22px;
+}
+
+.help-faq-section .help-intro {
+    margin-bottom: 35px;
+}
+
+.help-faq-list {
+    border-top: 1px solid #e8dfd3;
+}
+
+.help-faq-item {
+    border-bottom: 1px solid #e8dfd3;
+}
+
+.help-faq-question {
+    width: 100%;
+    border: none;
+    background: transparent;
+    padding: 22px 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    gap: 15px;
+    color: #453327;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.help-faq-question svg {
+    color: #a47e50;
+    transition: transform 0.25s;
+    flex-shrink: 0;
+}
+
+.help-faq-question .faq-rotated {
+    transform: rotate(180deg);
+}
+
+.help-faq-answer {
+    color: #81766c;
+    font-size: 14px;
+    line-height: 1.8;
+    padding: 0 35px 20px 5px;
+    margin: 0;
+}
+
+.help-contact-section {
+    max-width: 1130px;
+    margin: 0 auto 75px;
+    padding: 55px;
+    background: #f0eae0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: start;
+}
+
+.help-contact-info {
+    padding-top: 20px;
+}
+
+.help-contact-info h2 {
+    font-size: 38px;
+    line-height: 1.25;
+}
+
+.help-contact-info > p {
+    color: #81766c;
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 20px 0 35px;
+}
+
+.help-contact-detail {
+    display: flex;
+    gap: 17px;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.help-contact-detail .help-contact-icon {
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.help-contact-detail span {
+    color: #8d7c6b;
+    display: block;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.help-contact-detail a,
+.help-contact-detail p {
+    color: #453327;
+    text-decoration: none;
+    font-size: 14px;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.help-contact-form {
+    background: #fff;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+}
+
+.help-contact-form h3 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: 400;
+    margin: 0 0 8px;
+}
+
+.help-contact-form > p {
+    color: #8a7e72;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0 0 25px;
+}
+
+.help-contact-form label {
+    color: #514235;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.help-contact-form input,
+.help-contact-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #e7dfd5;
+    background: #fdfcf9;
+    padding: 13px 14px;
+    margin-bottom: 19px;
+    font-family: inherit;
+    font-size: 13px;
+    color: #453327;
+    outline: none;
+    resize: vertical;
+}
+
+.help-contact-form input:focus,
+.help-contact-form textarea:focus {
+    border-color: #b18b5c;
+}
+
+.help-submit-button {
+    background: #493426;
+    color: #fffaf3;
+    border: none;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.help-submit-button:hover {
+    background: #76563b;
+}
+
+.help-form-note {
+    color: #94887c;
+    font-size: 11px;
+    line-height: 1.6;
+    text-align: center;
+    margin-top: 14px;
+}
+
+.help-bottom {
+    text-align: center;
+    color: #92734f;
+    padding: 20px;
+}
+
+.help-bottom svg {
+    margin-bottom: 10px;
+}
+
+.help-bottom p {
+    color: #574333;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    margin: 0 0 8px;
+}
+
+.help-bottom span {
+    color: #998b7d;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 900px) {
+    .help-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .help-contact-section {
+        margin-left: 20px;
+        margin-right: 20px;
+        padding: 35px;
+        gap: 30px;
+    }
+
+    .help-account-banner {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .help-hero {
+        padding: 65px 25px;
+        min-height: 330px;
+    }
+
+    .help-hero-decoration {
+        display: none;
+    }
+
+    .help-grid {
+        grid-template-columns: 1fr;
+        padding: 0 18px;
+    }
+
+    .help-account-banner {
+        padding: 30px 25px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .help-contact-section {
+        grid-template-columns: 1fr;
+        padding: 25px 18px;
+        margin-left: 12px;
+        margin-right: 12px;
+    }
+
+    .help-contact-form {
+        padding: 25px 18px;
+    }
+
+    .help-contact-info h2 {
+        font-size: 31px;
+    }
+}
+.help-form-status {
+    padding: 13px 16px;
+    margin: 16px 0;
+    border-radius: 6px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.help-form-status.success {
+    background: #edf7ef;
+    color: #276738;
+    border: 1px solid #c9e7cf;
+}
+
+.help-form-status.error {
+    background: #fff0ef;
+    color: #a52d26;
+    border: 1px solid #f1ceca;
+}
+
+.help-submit-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}

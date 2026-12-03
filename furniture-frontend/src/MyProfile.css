@@ -1,0 +1,319 @@
+
+/* ================================
+   MY PROFILE - SRI DURGA FURNITURE
+================================ */
+
+.my-profile-page {
+    min-height: 100vh;
+    background: #f8f6f1;
+    padding: 65px 20px 90px;
+    color: #39291f;
+    box-sizing: border-box;
+}
+
+/* Page heading */
+
+.my-profile-header {
+    max-width: 1050px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.my-profile-header > span {
+    color: #a78353;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.my-profile-header h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 5vw, 50px);
+    font-weight: 400;
+    margin: 13px 0;
+    color: #38291f;
+}
+
+.my-profile-header p {
+    color: #8a7d70;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Main profile card */
+
+.my-profile-card {
+    max-width: 850px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 1px solid #eee6da;
+    box-shadow: 0 15px 50px rgba(56, 41, 31, 0.07);
+    padding: 45px 55px;
+    position: relative;
+}
+
+/* Profile identity */
+
+.my-profile-avatar {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    margin: 0 auto 17px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eee5d8;
+    color: #76573b;
+    border: 1px solid #dfceb5;
+}
+
+.my-profile-card > h2 {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: 400;
+    color: #39291f;
+    margin: 0 0 7px;
+}
+
+.my-profile-card > p {
+    text-align: center;
+    color: #968779;
+    font-size: 13px;
+    margin: 0 0 35px;
+    overflow-wrap: anywhere;
+}
+
+/* Form */
+
+.my-profile-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 22px;
+}
+
+.my-profile-field {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.my-profile-field label {
+    color: #5b4939;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    letter-spacing: 0.3px;
+}
+
+.my-profile-field input {
+    width: 100%;
+    height: 48px;
+    padding: 0 15px;
+    box-sizing: border-box;
+    border: 1px solid #e9e1d6;
+    background: #fdfcf9;
+    color: #453327;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    transition: 0.25s;
+}
+
+.my-profile-field input:focus {
+    border-color: #b18b5c;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(177, 139, 92, 0.09);
+}
+
+.my-profile-field input::placeholder {
+    color: #b5aa9e;
+}
+
+/* Read-only email */
+
+.my-profile-readonly,
+.my-profile-input-icon {
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 14px;
+    box-sizing: border-box;
+    border: 1px solid #e9e1d6;
+    background: #f5f2ec;
+    color: #92734f;
+}
+
+.my-profile-readonly span {
+    color: #807367;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.my-profile-input-icon {
+    background: #fdfcf9;
+}
+
+.my-profile-input-icon:focus-within {
+    border-color: #b18b5c;
+    box-shadow: 0 0 0 3px rgba(177, 139, 92, 0.09);
+}
+
+.my-profile-input-icon input {
+    border: none;
+    background: transparent;
+    padding: 0;
+    height: 46px;
+    box-shadow: none;
+}
+
+.my-profile-input-icon input:focus {
+    border: none;
+    box-shadow: none;
+}
+
+/* Account information */
+
+.my-profile-account-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 35px;
+    padding: 22px;
+    background: #f8f5ef;
+    border: 1px solid #eee5d8;
+}
+
+.my-profile-account-info > div {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    flex-wrap: wrap;
+}
+
+.my-profile-account-info svg {
+    color: #a78353;
+}
+
+.my-profile-account-info span {
+    color: #8b7e70;
+    font-size: 12px;
+}
+
+.my-profile-account-info strong {
+    color: #493628;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+/* Save button */
+
+.my-profile-save {
+    width: 100%;
+    min-height: 51px;
+    margin-top: 28px;
+    border: none;
+    background: #493426;
+    color: #fffaf3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 11px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.my-profile-save:hover:not(:disabled) {
+    background: #76563b;
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgba(73, 52, 38, 0.15);
+}
+
+.my-profile-save:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+/* Success and error messages */
+
+.my-profile-error,
+.my-profile-success {
+    padding: 13px 15px;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 22px 0 0;
+}
+
+.my-profile-error {
+    background: #fff0ed;
+    border: 1px solid #f0c9c0;
+    color: #a23f32;
+}
+
+.my-profile-success {
+    background: #edf7ef;
+    border: 1px solid #cce5d0;
+    color: #397448;
+}
+
+/* Loading and error screen */
+
+.my-profile-message {
+    min-height: 65vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    text-align: center;
+    color: #76573b;
+    background: #f8f6f1;
+    font-family: Georgia, serif;
+    font-size: 19px;
+}
+
+/* Responsive design */
+
+@media (max-width: 650px) {
+    .my-profile-page {
+        padding: 45px 14px 65px;
+    }
+
+    .my-profile-header {
+        margin-bottom: 30px;
+    }
+
+    .my-profile-card {
+        padding: 32px 20px;
+    }
+
+    .my-profile-form-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .my-profile-account-info {
+        grid-template-columns: 1fr;
+        padding: 18px;
+        gap: 17px;
+    }
+
+    .my-profile-card > h2 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 380px) {
+    .my-profile-card {
+        padding: 28px 15px;
+    }
+
+    .my-profile-header h1 {
+        font-size: 35px;
+    }
+}
